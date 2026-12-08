@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Si Nona Jaya - Sistem Absensi</title>
+
+    <meta name="description"
+          content="Sistem Informasi Absensi Si Nona Jaya">
+
+    <meta name="robots" content="noindex, nofollow">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #eaf5ff, #f4fff8);
+            color: #234;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 420px;
+            padding: 35px 25px;
+            text-align: center;
+            background: white;
+            border-radius: 18px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #087db5;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #667788;
+            font-size: 14px;
+        }
+
+        .loader {
+            width: 42px;
+            height: 42px;
+            border: 4px solid #dce8ef;
+            border-top: 4px solid #1685bd;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 25px auto;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .manual-link {
+            display: inline-block;
+            margin-top: 15px;
+            color: #087db5;
+            font-weight: bold;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Si Nona Jaya</h2>
+
+        <p>
+            Sistem Informasi Absensi
+        </p>
+
+        <div class="loader"></div>
+
+        <p>
+            Sedang menghubungkan ke aplikasi...
+        </p>
+
+        <a class="manual-link"
+           href="https://script.google.com/macros/s/AKfycbzGd92edT48DdbBVCW5ItMVrE1LbPoPSJx_EO3V-kpXJweK4qjsTRc1cqMdrloAfK_BvA/exec">
+            Klik di sini jika tidak dialihkan
+        </a>
+
+    </div>
+
+    <script>
+        // URL APLIKASI GOOGLE APPS SCRIPT
+        const APP_URL =
+        "https://script.google.com/macros/s/AKfycbzGd92edT48DdbBVCW5ItMVrE1LbPoPSJx_EO3V-kpXJweK4qjsTRc1cqMdrloAfK_BvA/exec";
+
+        // REDIRECT OTOMATIS
+        window.location.replace(APP_URL);
+    </script>
+
+</body>
+</html>
