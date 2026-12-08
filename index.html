@@ -5,12 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Si Nona Jaya - Sistem Absensi</title>
+    <title>Si Nona Jaya</title>
 
     <meta name="description"
-          content="Sistem Informasi Absensi Si Nona Jaya">
+          content="Website Resmi Si Nona Jaya">
 
     <meta name="robots" content="noindex, nofollow">
+
+    <!-- Pengalihan otomatis -->
+    <meta http-equiv="refresh"
+          content="0;url=https://sites.google.com/view/sinonajaya/">
 
     <style>
         * {
@@ -21,10 +25,10 @@
             margin: 0;
             min-height: 100vh;
             display: flex;
-            justify-content: center;
             align-items: center;
+            justify-content: center;
             font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #eaf5ff, #f4fff8);
+            background: linear-gradient(135deg, #eaf5ff, #effaf2);
             color: #234;
         }
 
@@ -40,12 +44,6 @@
 
         h2 {
             color: #087db5;
-            margin-bottom: 10px;
-        }
-
-        p {
-            color: #667788;
-            font-size: 14px;
         }
 
         .loader {
@@ -59,12 +57,10 @@
         }
 
         @keyframes spin {
-            to {
-                transform: rotate(360deg);
-            }
+            to { transform: rotate(360deg); }
         }
 
-        .manual-link {
+        a {
             display: inline-block;
             margin-top: 15px;
             color: #087db5;
@@ -80,30 +76,22 @@
 
         <h2>Si Nona Jaya</h2>
 
-        <p>
-            Sistem Informasi Absensi
-        </p>
+        <p>Selamat datang di website Si Nona Jaya</p>
 
         <div class="loader"></div>
 
-        <p>
-            Sedang menghubungkan ke aplikasi...
-        </p>
+        <p>Sedang membuka website...</p>
 
-        <a class="manual-link"
-           href="https://script.google.com/macros/s/AKfycbzGd92edT48DdbBVCW5ItMVrE1LbPoPSJx_EO3V-kpXJweK4qjsTRc1cqMdrloAfK_BvA/exec">
+        <a href="https://sites.google.com/view/sinonajaya/">
             Klik di sini jika tidak dialihkan
         </a>
 
     </div>
 
     <script>
-        // URL APLIKASI GOOGLE APPS SCRIPT
-        const APP_URL =
-        "https://script.google.com/macros/s/AKfycbzGd92edT48DdbBVCW5ItMVrE1LbPoPSJx_EO3V-kpXJweK4qjsTRc1cqMdrloAfK_BvA/exec";
-
-        // REDIRECT OTOMATIS
-        window.location.replace(APP_URL);
+        window.location.replace(
+            "https://sites.google.com/view/sinonajaya/"
+        );
     </script>
 
 </body>
