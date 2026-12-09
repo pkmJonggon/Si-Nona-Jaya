@@ -1,5 +1,6 @@
 
 {
+  "id": "/Si-Nona-Jaya/",
   "name": "Si Nona Jaya - Sistem Absensi",
   "short_name": "Si Nona Jaya",
   "description": "Sistem Informasi Absensi Pegawai BLUD",
@@ -9,6 +10,7 @@
   "orientation": "portrait",
   "background_color": "#eaf5ff",
   "theme_color": "#087db5",
+  "prefer_related_applications": false,
   "icons": [
     {
       "src": "/Si-Nona-Jaya/icons/icon-192.png",
