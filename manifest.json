@@ -12,15 +12,16 @@
   "theme_color": "#087db5",
   "prefer_related_applications": false,
   "icons": [
-    {
-      "src": "/Si-Nona-Jaya/icons/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "/Si-Nona-Jaya/icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png"
-    }
-  ]
-}
+  {
+    "src": "/Si-Nona-Jaya/icon-192.png",
+    "sizes": "192x192",
+    "type": "image/png",
+    "purpose": "any"
+  },
+  {
+    "src": "/Si-Nona-Jaya/icon-512.png",
+    "sizes": "512x512",
+    "type": "image/png",
+    "purpose": "any"
+  }
+]
