@@ -3,17 +3,20 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Si Nona Jaya - Sistem Absensi</title>
-
+    <title>Si Nona Jaya</title>
     <meta name="description" content="Sistem Informasi Absensi Si Nona Jaya">
-    <meta name="robots" content="noindex, nofollow">
+
+    <!-- Konfigurasi PWA -->
+    <link rel="manifest" href="/Si-Nona-Jaya/manifest.json">
+    <meta name="theme-color" content="#087db5">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Si Nona Jaya">
 
     <style>
-        * {
-            box-sizing: border-box;
-        }
+        * { box-sizing: border-box; }
 
         body {
             margin: 0;
@@ -21,93 +24,102 @@
             display: flex;
             justify-content: center;
             align-items: center;
+            padding: 20px;
             font-family: Arial, sans-serif;
             background: linear-gradient(135deg, #eaf5ff, #f4fff8);
             color: #234;
         }
 
         .container {
-            width: 90%;
+            width: 100%;
             max-width: 420px;
             padding: 35px 25px;
             text-align: center;
             background: white;
-            border-radius: 18px;
-            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0,0,0,.08);
         }
 
-        h2 {
-            color: #087db5;
-            margin-bottom: 10px;
+        .logo {
+            width: 90px;
+            height: 90px;
+            object-fit: contain;
+            margin-bottom: 12px;
         }
+
+        h2 { color: #087db5; margin-bottom: 8px; }
 
         p {
             color: #667788;
             font-size: 14px;
+            line-height: 1.6;
         }
 
-        .loader {
-            width: 42px;
-            height: 42px;
-            border: 4px solid #dce8ef;
-            border-top: 4px solid #1685bd;
-            border-radius: 50%;
-            animation: spin 1s linear infinite;
-            margin: 25px auto;
-        }
-
-        @keyframes spin {
-            to {
-                transform: rotate(360deg);
-            }
-        }
-
-        .manual-link {
-            display: inline-block;
-            margin-top: 15px;
-            color: #087db5;
+        .open-button {
+            display: block;
+            margin-top: 25px;
+            padding: 15px;
+            border-radius: 12px;
+            background: #087db5;
+            color: white;
             font-weight: bold;
             text-decoration: none;
         }
 
-        .manual-link:hover {
-            text-decoration: underline;
+        .open-button:active { opacity: .8; }
+
+        .note {
+            margin-top: 20px;
+            font-size: 12px;
         }
     </style>
 </head>
 
 <body>
+    <main class="container">
 
-    <div class="container">
+        <!-- Logo Si Nona Jaya -->
+        <img
+            class="logo"
+            src="https://drive.google.com/thumbnail?id=11jJZ01H-1ZJEa_qLh58_ft480RazJoAx&sz=w500"
+            alt="Logo Si Nona Jaya"
+        >
 
         <h2>Si Nona Jaya</h2>
 
-        <p>
-            Sistem Informasi Absensi
-        </p>
-
-        <div class="loader"></div>
+        <p>Sistem Informasi Absensi</p>
 
         <p>
-            Sedang menghubungkan ke aplikasi...
+            Selamat datang di aplikasi absensi
+            pegawai BLUD.
         </p>
 
-        <a class="manual-link"
-           href="https://script.google.com/macros/s/AKfycbyDPhk-IeIhpK1uzYQdc81RvIyf5-rguB1J1ZYQgCIDhU895HqUMy3SH_0V3h3u7BBYhQ/exec">
-            Klik di sini jika tidak dialihkan
+        <a
+            class="open-button"
+            href="https://script.google.com/macros/s/AKfycbyDPhk-IeIhpK1uzYQdc81RvIyf5-rguB1J1ZYQgCIDhU895HqUMy3SH_0V3h3u7BBYhQ/exec"
+            target="_blank"
+            rel="noopener"
+        >
+            BUKA APLIKASI ABSENSI
         </a>
 
-    </div>
+        <p class="note">
+            Pastikan GPS dan izin kamera telah diaktifkan.
+        </p>
+
+    </main>
 
     <script>
-        // URL APLIKASI GOOGLE APPS SCRIPT
-        const APP_URL =
-        "https://script.google.com/macros/s/AKfycbyDPhk-IeIhpK1uzYQdc81RvIyf5-rguB1J1ZYQgCIDhU895HqUMy3SH_0V3h3u7BBYhQ/exec";
-
-        // REDIRECT OTOMATIS
-        window.location.replace(APP_URL);
+        if ("serviceWorker" in navigator) {
+            window.addEventListener("load", () => {
+                navigator.serviceWorker.register(
+                    "/Si-Nona-Jaya/sw.js",
+                    { scope: "/Si-Nona-Jaya/" }
+                ).catch(error => {
+                    console.error("Service Worker:", error);
+                });
+            });
+        }
     </script>
-
 </body>
 </html>
-    
